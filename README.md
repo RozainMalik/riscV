@@ -63,7 +63,7 @@ Pick a program from **Examples…** to start:
 | `F10`, `Alt + .` | Step |
 | `Shift + F10`, `Alt + ,` | Step back |
 | `Alt + R` | Reset |
-
+<!-- 
 ## Deploying
 
 `.github/workflows/deploy.yml` tests, builds and publishes the site to GitHub Pages on every push to `main`. To turn it on, go to **Settings → Pages → Source** and choose **GitHub Actions**.
@@ -85,6 +85,6 @@ src/
 legacy/             the original C++ terminal simulator
 ```
 
-The memory map matches RARS: `.text` starts at `0x00400000`, `.data` at `0x10010000`, `sp` = `0x7fffeffc` and `gp` = `0x10008000`. Execution begins at `main` if that label exists.
+The memory map matches RARS: `.text` starts at `0x00400000`, `.data` at `0x10010000`, `sp` = `0x7fffeffc` and `gp` = `0x10008000`. Execution begins at `main` if that label exists. -->
 
-Built with TypeScript, React, Vite and CodeMirror 6.
+<!-- Built with TypeScript, React, Vite and CodeMirror 6. -->
